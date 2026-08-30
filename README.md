@@ -67,9 +67,9 @@ Content exploring the role of corporate partnerships in supporting women-focused
 
 | File | Description |
 |---|---|
-| `Internship_Report.pdf` | Final internship report |
-| `Internship_Presentation.pptx` | Internship presentation |
-| `Internship_Certificate.pdf` | Internship completion certificate |
+| `Himanshu_Singh_Mehra_Internship_Report.pdf` | Final internship report |
+| `Himanshu_Singh_Mehra_Internship.pptx` | Internship presentation |
+| `himanshu internship certificate.pdf` | Internship completion certificate |
 
 ## Internship Completion
 
